@@ -1,0 +1,30 @@
+{
+  "n_samples": 569,
+  "n_features": 30,
+  "n_benign": 357,
+  "n_malignant": 212,
+  "missing": 0,
+  "duplicates": 0,
+  "rows_with_outlier": 171,
+  "n_train": 455,
+  "n_test": 114,
+  "dropped_features": [
+    "mean perimeter",
+    "mean area",
+    "perimeter error",
+    "area error",
+    "worst radius",
+    "worst perimeter",
+    "worst area"
+  ],
+  "n_kept": 23,
+  "top6_corr": {
+    "worst concave points": 0.7935660171412687,
+    "worst perimeter": 0.7829141371737584,
+    "mean concave points": 0.7766138400204349,
+    "worst radius": 0.7764537785950386,
+    "mean perimeter": 0.742635529725832,
+    "worst area": 0.7338250349210504
+  },
+  "best_model": "SVM (RBF)"
+}

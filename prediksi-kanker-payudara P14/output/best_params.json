@@ -1,0 +1,18 @@
+{
+  "Logistic Regression": {
+    "C": 0.1,
+    "class_weight": "balanced",
+    "penalty": "l2"
+  },
+  "Random Forest": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "min_samples_split": 5,
+    "n_estimators": 100
+  },
+  "SVM (RBF)": {
+    "C": 10,
+    "class_weight": "balanced",
+    "gamma": 0.01
+  }
+}
